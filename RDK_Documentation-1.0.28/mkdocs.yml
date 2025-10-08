@@ -1,0 +1,156 @@
+site_name: RDK Documentation
+site_url: https://github.com/
+
+repo_name: Source Code
+repo_url: https://github.com/rdkcentral   
+
+plugins:
+  - search
+  - mermaid2
+use_directory_urls: true
+theme:
+  name: material
+  logo: assets/logo.png
+  custom_dir: overrides  
+  favicon: assets/favicon.ico
+  highlightjs: true
+  user_color_mode_toggle: true
+  features:
+    - navigation.footer
+    - navigation.tabs
+    - toc.follow
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+    - content.tabs.link
+    - content.tabs
+    - content.width
+    # - navigation.expand
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/link
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: '#00b2dc'
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: '#00b2dc'
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to system preference
+  font:
+    text: 'IBM Plex Sans'
+    code: 'Fira Code'
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.emoji:
+      emoji_generator: "!!python/name:materialx.emoji.to_svg"
+  - pymdownx.superfences: # Enable mermaid
+      # custom_fences:
+      #   - name: mermaid
+      #     class: mermaid
+      #     format: "!!python/name:pymdownx.superfences.fence_code_format"
+extra_css:
+  - assets/stylesheets/extra.css
+  - assets/stylesheets/entertainment.css
+  - assets/stylesheets/getting-started.css
+  - assets/stylesheets/connectivity.css
+  - assets/stylesheets/devices.css
+  - assets/stylesheets/footer.css
+  - assets/stylesheets/sidepanes.css
+  - assets/stylesheets/sitemap.css
+  - https://fonts.googleapis.com/icon?family=Material+Icons
+extra_javascript:
+  - assets/javascripts/extra.js
+nav:
+  - Home: README.md
+  - Entertainment:
+    - Home: ./entertainment/docs/README.md
+    - Architecture: ./entertainment/docs/rdk7-architecture.md
+    - Features: ./entertainment/docs/rdk7-features.md
+    - Try Out RDK: ./entertainment/docs/tryout_rdkv_rdk7.md
+    - Porting Kit: ./entertainment/docs/rdk7-vendor-porting-guide.md
+    - Core Components:
+      - Component List: ./entertainment/docs/rdkv_components.md
+      - Westeros: ./entertainment/docs/components/westeros.md
+      - RDK Shell: ./entertainment/docs/components/rdkshell.md
+    - Device Profiles: ./entertainment/docs/video_profiles.md
+    - Releases: https://wiki.rdkcentral.com/display/RDK/RDK7+Release+Notes
+  - Connectivity:
+    - Home: ./connectivity/docs/README.md
+    - Architecture: ./connectivity/docs/architecture.md
+    - Features: ./connectivity/docs/features.md
+    - Try Out RDK: ./connectivity/docs/tryout_rdkb.md
+    - Device Profiles: ./connectivity/docs/profiles.md
+    - Core Components:
+      - Component List: ./connectivity/docs/rdkb_components.md
+      - Cellular Manager: ./connectivity/docs/components/cellularmanager.md
+      - WAN Manager: ./connectivity/docs/components/wanmanager.md
+      - GPON Manager: ./connectivity/docs/components/gponmanager.md
+      - PSM OldPrompt: ./connectivity/docs/components/PSM_Oldprompt.md
+      - PSM GPT5: ./connectivity/docs/components/PSM_GPT5.md
+      - PSM_Claude: ./connectivity/docs/components/PSM_Claude.md
+      - WAN Mgr Rama: ./connectivity/docs/components/WANMgr Rama.md
+      - WAN Mgr GPT5: ./connectivity/docs/components/WANMgr GPT5.md
+    - Releases: https://wiki.rdkcentral.com/display/CMF/RDK-B+Code+Releases
+  - Getting Started: ./preview-rdk/docs/getting-started.md
+  - Tools:
+      - TDK: ./tools/docs/TDK.md
+      - Automatics: ./tools/docs/Automatics.md
+  - Review:
+      - Component List: ./review/README.md
+      - WAN Manager: ./review/WANManager.md
+      - Cellular Manager: ./review/CellularManager.md
+      - GPON Manager: ./review/GPONManager.md
+      - PPP Manager: ./review/PPPManager.md
+      - VLAN Manager: ./review/VLANManager.md
+      - Telco Voice Manager: ./review/TelcoVoiceManager.md
+      - CCSP PSM: ./review/CCSPPSM.md
+      - CCSP LM Lite: ./review/LMLite.md
+      - CCSP PandM: ./review/CCSPPandM.md
+      - One WiFi: ./review/OneWifi.md
+      - RBus: ./review/RBus.md
+      - Utopia: ./review/Utopia.md
+  - Device Management:
+      - Overview: ./device-management/docs/README.md
+      - XConf: ./device-management/docs/XConf.md
+      - Telemetry: ./device-management/docs/Telemetry.md
+      - Web PA: ./device-management/docs/Webpa.md
+      - TR 369: ./device-management/docs/TR369.md
+      - Log Upload: ./device-management/docs/LogUpload.md
+  - Comparison:
+      - PNM_Claude: ./docu/bhanu/pnm_claude.md
+      - PNM_GPT5: ./docu/bhanu/pnm_gpt5.md
+      - Utopia_Claude: ./docu/bhanu/utopia_claude.md
+      - Utopia_GPT5: ./docu/bhanu/utopia_gpt5.md
+      - WANMGr_Claude: ./docu/bhanu/wanmgr_claude.md
+      - WANMGr_GPT5: ./docu/bhanu/wanmgr_gpt5.md
+      - Utopia_Claude: ./docu/bhanu/utopia_claude.md
+      - Utopia_GPT5: ./docu/bhanu/utopia_gpt5.md
+      - CL_Claude: ./docu/raheen/cl_claude.md
+      - CL_GPT5: ./docu/raheen/cl_gpt5.md
+      - LMLite_Claude: ./docu/raheen/lmlite_claude.md
+      - LMLite_GPT5: ./docu/raheen/lmlite_gpt5.md
+      - PSM_Claude: ./docu/raheen/psm_claude.md
+      - PSM_GPT5: ./docu/raheen/psm_gpt5.md
+      - WANMGr_Claude_2609: ./docu/WANMgr_Claude_2609.md
+      - WANMGr_GPT5_2609: ./docu/WANMgr_GPT5_2609.md
+      - LMLite_Claude_2609: ./docu/LMLite_Claude_2609.md
+      - LMLite_GPT5_2609: ./docu/LMLite_GPT5_2609.md
+      - PSM_Claude_2609: ./docu/PSM_Claude_2609.md
+      - PSM_GPT5_2609: ./docu/PSM_GPT5_2609.md
+      - RBUS_Claude_2609: ./docu/RBUS_Claude_2609.md
+      - RBUS_GPT5_2609: ./docu/RBUS_GPT5_2609.md
+      - Template_Rama: ./docu/doc_template_orig_rama.md
+      - Template_2609: ./docu/doc_template_mod_2609.md
